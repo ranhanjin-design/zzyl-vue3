@@ -56,7 +56,27 @@ export default defineConfig(({ mode, command }) => {
          '^/v3/api-docs/(.*)': {
           target: baseUrl,
           changeOrigin: true,
+        },
+
+        // 👇👇👇 新增 Knife4j 相关静态资源及接口的代理配置 👇👇👇
+        '/v3/api-docs': {
+          target: baseUrl,
+          changeOrigin: true
+        },
+        '/webjars': {
+          target: baseUrl,
+          changeOrigin: true
+        },
+        '/swagger-resources': {
+          target: baseUrl,
+          changeOrigin: true
+        },
+        '/v2/api-docs': {
+          target: baseUrl,
+          changeOrigin: true
         }
+        // 👆👆👆 新增配置结束 👆👆👆
+
       }
     },
     css: {
