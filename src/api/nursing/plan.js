@@ -42,3 +42,10 @@ export function delPlan(id) {
     method: 'delete'
   })
 }
+// 查询所有护理计划 (供下拉框使用)
+export function getAllNursingPlans () {
+  return request({
+    url: '/nursing/plan/all',
+    method: 'get'
+  })
+}
